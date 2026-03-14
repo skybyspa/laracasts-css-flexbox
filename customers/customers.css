@@ -1,0 +1,23 @@
+body {
+    background-color: #1e1e1e;
+    color: white;
+    padding: 2rem;
+}
+
+section {
+    background-color: #32343c;
+    max-width: 52rem;
+    margin: auto;
+    padding: 2rem;
+    min-height: 30rem;
+    
+    display: flex;
+    /* horizontal */
+    justify-content: center;
+    /* vertical */
+    align-items: center;
+    gap: 2.4rem;
+    flex-wrap: wrap;
+    /* */
+    align-content: space-evenly;
+}

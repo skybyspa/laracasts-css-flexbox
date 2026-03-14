@@ -1,0 +1,27 @@
+body {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+ul {
+    list-style-type: none;
+    padding: 2.4rem 2.4rem;
+    display: flex;
+    gap: 2.4rem;
+    /* justify-content: flex-start; */
+    justify-content: center;
+    /* justify-content: flex-end; */
+    /* justify-content: space-between; */
+    /* justify-content: space-around; */
+    /* justify-content: space-evenly; */
+    align-items: center;
+    /* align-items: flex-start; */
+    /* align-items: flex-end; */
+    /* align-items: baseline */
+    /* By default... align-items: stretch*/ 
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}

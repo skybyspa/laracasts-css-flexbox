@@ -1,0 +1,29 @@
+body {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+
+div {
+    width: 14rem;
+    background-color: #32343c;
+    padding: 1.5rem;
+    border-radius: 0.25rem;
+    text-align: center;
+}
+
+/* section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+} */
+
+section {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
